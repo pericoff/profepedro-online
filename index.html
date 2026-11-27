@@ -93,6 +93,15 @@ footer{border-top:1px solid #e2e0f1;color:#77768d;font-size:13px;padding:26px 0;
 .simulation-group.strategy-lab .card:nth-child(3) .symbol{background:#dbf8f1}
 .simulation-group{scroll-margin-top:20px}
 @media(max-width:790px){.sim-picker{grid-template-columns:1fr}.sim-choice{padding:15px}.sim-choice strong{font-size:17px}}
+
+/* Acceso institucional a investigación */
+.research-link{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#edf4f8;border:2px solid #cddfeb;border-left:7px solid #205383;border-radius:18px;padding:22px 26px;margin:0 0 38px}
+.research-link .research-kicker{display:block;color:#205383;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.research-link h2{font-size:clamp(20px,2.3vw,26px);line-height:1.2;color:#213d62;margin:6px 0}
+.research-link p{margin:0;color:#394c64;font-size:14px;max-width:620px}
+.research-link a{display:inline-block;padding:12px 18px;border-radius:10px;background:#205383;color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+.research-link a:hover{background:#173d63}
+@media(max-width:790px){.research-link{padding:21px}.research-link a{width:100%;text-align:center}}
 </style>
 </head>
 <body>
@@ -114,6 +123,10 @@ footer{border-top:1px solid #e2e0f1;color:#77768d;font-size:13px;padding:26px 0;
 <a class="sim-choice choice-strategos" href="#strategos-title"><span class="choice-emoji" aria-hidden="true">✦</span><span><strong>STRATEGOS IA</strong><small>Gestión empresarial · Ver 3 accesos</small></span><span class="choice-arrow" aria-hidden="true">↓</span></a>
 <a class="sim-choice choice-strategy-lab" href="#strategy-lab-title"><span class="choice-emoji" aria-hidden="true">🎯</span><span><strong>STRATEGOS STRATEGY LAB</strong><small>Dirección estratégica · Ver 3 accesos</small></span><span class="choice-arrow" aria-hidden="true">↓</span></a>
 </nav>
+<section class="research-link" aria-labelledby="research-link-title">
+<div><span class="research-kicker">Investigación · Universidad de Jaén</span><h2 id="research-link-title">Grupo de Investigación SEJ-232 · DOC</h2><p>Dirección y Organización para la Competitividad. Conoce el equipo, sus líneas de investigación, publicaciones, proyectos y transferencia.</p></div>
+<a href="https://pericoff.github.io/sej232/" target="_blank" rel="noopener noreferrer" aria-label="Acceder a la web del grupo de investigación SEJ-232 DOC (se abre en una pestaña nueva)">Visitar web SEJ-232 ↗</a>
+</section>
 <section class="simulation-group" aria-labelledby="cbc-title">
 <div class="simulation-head"><h2 id="cbc-title">♻️ Circular Business Challenge 2</h2><span class="label">Construcción sostenible · Economía circular</span></div>
 <div class="cards">
